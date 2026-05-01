@@ -1,0 +1,5 @@
+housing,contacts,conversions,conversion_rate,metric,loan
+no,20081,3354,0.1670235546038544,housing,
+yes,25130,1935,0.07699960206923995,housing,
+,37967,4805,0.12655727342165565,loan,no
+,7244,484,0.06681391496410823,loan,yes

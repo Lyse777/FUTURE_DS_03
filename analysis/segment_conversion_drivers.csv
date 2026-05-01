@@ -1,0 +1,7 @@
+driver,conversion_rate,note
+Contact channel: cellular,0.14918900460986853,Best scaled channel by volume and quality.
+Previous outcome: success,0.6472534745201853,Best conversion signal in the dataset.
+Campaign intensity: 1 contact,0.14597583219334245,Conversion weakens as contact count rises.
+Age segment: 65+,0.42098765432098767,"Highest converting age segment, though smaller volume."
+Age segment: 18-24,0.2558714462299135,Second strongest age segment by rate.
+"Balance band: 1,501-5,000",0.16608695652173913,Strong financial capacity segment.
